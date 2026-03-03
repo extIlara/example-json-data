@@ -1,0 +1,56 @@
+{
+  "level_name": "Plata",
+  "benefits": {
+    "title": "Tu nivel Plata te da estos beneficios",
+    "items":[
+    {
+      "id": "bono_10k_puntos",
+      "type": "VerticalPromoCardView",
+      "title": "Bonificación de 10,000 puntos",
+      "subtitle": "",
+      "info": "Acumula 10,000 puntos por cada 10 noches reservadas en cualquier hotel Hilton.",
+      "img": "https://github.com/vctr31/figma-token/blob/7847ef8220ce9514cdee748bf0d2a5a9f4291a4c/8fefcea79e0caf493db758ca561f1ab45dae35a5.png",
+      "cta": {
+        "text": "Redimir puntos",
+        "action": "redeem_points",
+        "payload": "10k_bonus"
+      }
+    }
+  ]
+},
+  "experiences": {
+    "title": "Vive experiencias únicas con Hilton",
+    "items":[
+    {
+      "id": "discover_new_experiences_silver",
+      "type": "HorizontalCardView",
+      "title": "Descubre nuevas experiencias",
+      "subtitle": "",
+      "info": "Explora las actividades y estancias que puedes obtener con tu membresía.",
+      "img": "https://github.com/vctr31/figma-token/blob/7847ef8220ce9514cdee748bf0d2a5a9f4291a4c/8fefcea79e0caf493db758ca561f1ab45dae35a5.png",
+      "cta": {
+        "text": "Ver más",
+        "action": "view_more",
+        "payload": "https://www.hilton.com/en/hilton-honors/points-explorer/"
+      }
+    }    
+  ]
+},
+  "upgrade":{
+    "title": "",
+    "items":[ 
+    {
+      "id": "upgrade_gold",
+      "type": "HorizontalCardView",
+      "title": "Sube a nivel Oro",
+      "subtitle": "",
+      "info": "Conoce los beneficios que puedes obtener acumulando puntos.",
+      "img": "https://github.com/vctr31/figma-token/blob/7847ef8220ce9514cdee748bf0d2a5a9f4291a4c/8fefcea79e0caf493db758ca561f1ab45dae35a5.png",
+      "cta": {
+        "text": "Ver más",
+        "action": "view_more",
+        "payload": "benefits_gold"
+      }
+    }
+  ]}
+}
